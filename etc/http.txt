@@ -1,0 +1,18 @@
+sudo touch /etc/apache2/sites-available/portal.conf
+
+
+<VirtualHost *:80>
+
+ServerName spring.com
+ServerAlias www.spring.com
+DocumentRoot /var/www/spring
+<Directory /var/www/spring>
+    Options -Indexes +FollowSymLinks
+    AllowOverride All
+    Require all granted
+</Directory>
+
+</VirtualHost>
+
+
+#sudo a2ensite spring.conf
